@@ -1,0 +1,336 @@
+# MediVision .gitignore
+# Excludes unnecessary files from Git repository
+
+# ============================================
+# Python
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# ============================================
+# Machine Learning / AI Models
+# ============================================
+
+# Large model files (if you download them locally)
+*.h5
+*.pb
+*.onnx
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.msgpack
+
+# HuggingFace cache (models download here - VERY LARGE!)
+.cache/
+cache/
+.transformers_cache/
+huggingface/
+
+# Model checkpoints
+checkpoints/
+*.ckpt
+
+# Training logs
+logs/
+*.log
+runs/
+tensorboard/
+
+# Dataset files (can be huge)
+*.csv
+*.tsv
+*.txt
+data/
+datasets/
+
+# ============================================
+# Node.js / React / Frontend
+# ============================================
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Production build
+dist/
+build/
+
+# Testing
+coverage/
+
+# Misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vite
+.vite/
+*.local
+
+# ============================================
+# Environment & Configuration
+# ============================================
+
+# Environment variables (sensitive data!)
+.env
+.env.*
+!.env.example
+config.local.js
+secrets.json
+
+# ============================================
+# Operating System
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# IDEs and Editors
+# ============================================
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# Project Specific
+# ============================================
+
+# Flask session files
+flask_session/
+instance/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded images (if storing locally)
+uploads/
+user_uploads/
+temp_images/
+
+# Log files
+*.log
+/tmp/
+temp/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# Generated documentation
+docs/_build/
+site/
+
+# Test images (keep Test_Images in Models folder, but exclude user uploads)
+# Models/Test_Images/ is intentionally kept for demo purposes
+
+# ============================================
+# Temporary Files
+# ============================================
+
+# System temp
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Package manager locks (optional - uncomment if needed)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ============================================
+# Secrets & Credentials (IMPORTANT!)
+# ============================================
+
+# API Keys
+*secret*
+*apikey*
+*api_key*
+credentials.json
+token.json
+
+# SSL Certificates
+*.pem
+*.key
+*.cert
+*.crt
+
+# ============================================
+# Large Files (GitHub has 100MB limit)
+# ============================================
+
+# Compressed archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Large image datasets
+*.npy
+*.npz
+
+# ============================================
+# Git-specific
+# ============================================
+
+# Git merge files
+*.orig
+
+# ============================================
+# Documentation Drafts (optional)
+# ============================================
+
+# Keep published docs, ignore drafts
+*draft*
+*DRAFT*
+notes.txt
+TODO.txt
+scratch.md
+
+# ============================================
+# Python Model Caches (HuggingFace specific)
+# ============================================
+
+# Transformers cache - this gets HUGE!
+~/.cache/huggingface/
+.cache/huggingface/
+
+# Torch cache
+~/.cache/torch/
+.cache/torch/
+
